@@ -14,7 +14,8 @@
     "seed": "npm --prefix backend run seed",
     "seed:reset": "npm --prefix backend run seed:reset",
     "test:models": "npm --prefix backend run test:models",
-    "test": "npm --prefix backend test"
+    "test": "npm --prefix backend test",
+    "verify:deploy": "npm --prefix backend run verify:deploy"
   },
   "author": "",
   "license": "ISC"
