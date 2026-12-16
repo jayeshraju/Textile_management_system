@@ -215,7 +215,30 @@ npm run build
 
 ---
 
-## 9. Cloud Deployment
+## 9. Verify a Deployed Backend
+
+After deploying the backend, run the deployment smoke checks from the repository root:
+
+```bash
+npm run verify:deploy
+```
+
+By default, the script checks `http://127.0.0.1:5000`. To target a hosted API, set `DEPLOY_URL` before running it:
+
+```bash
+# macOS / Linux
+DEPLOY_URL=https://your-backend.example.com npm run verify:deploy
+
+# PowerShell
+$env:DEPLOY_URL = "https://your-backend.example.com"
+npm run verify:deploy
+```
+
+The script checks the public health endpoint and verifies that protected endpoints reject unauthenticated requests. Optional authenticated smoke tests require `VERIFY_EMAIL` and `VERIFY_PASSWORD` to be supplied securely through the shell environment; do not commit credentials to the repository.
+
+---
+
+## 10. Cloud Deployment
 
 ### Frontend (Vercel)
 1. Import repository into Vercel.
