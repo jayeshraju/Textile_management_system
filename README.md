@@ -205,7 +205,7 @@ npm run test:tier1
 npm run test:tier2
 
 # Run full integration suite (95 assertions)
-npm run test:all
+npm test
 
 # Run frontend production build & lint validation
 cd ../frontend
